@@ -1,0 +1,4 @@
+bin/
+obj/
+.vs/
+php/db_connect.php

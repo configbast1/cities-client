@@ -1,0 +1,10 @@
+<?php
+// Підключення до бази даних. Скопіюйте цей файл як db_connect.php і впишіть свої дані з панелі хостингу.
+define('HOST', 'fdbXXXX.awardspace.net');
+define('USER', 'your_db_login');
+define('PASS', 'your_db_password');
+define('DB',   'your_db_name');
+
+$con = mysqli_connect(HOST, USER, PASS, DB) or die('unable to connect to db');
+mysqli_set_charset($con, 'utf8mb4');
+?>
