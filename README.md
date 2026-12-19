@@ -57,3 +57,7 @@ CREATE TABLE City (
 Консоль клієнта з вводом міста та списком усіх міст:
 
 ![Консоль клієнта](screenshots/console.png)
+
+Таблиця `City` у phpMyAdmin із записами:
+
+![Таблиця City](screenshots/phpmyadmin.png)
